@@ -1,11 +1,16 @@
 main:
   # Always add a unique gtag_item to enable google analytics tracking!!
+  - title: Inferact
+    title_link: https://inferact.ai/
+    group: Member of Technical Staff
+    date: 08/2026 - Present
+    description: vLLM TPU
 
   - title: Google
     title_link: https://techsysinfra.google/research/
     group: Systems Research Group
-    date: 11/2025 - Present
-    description: TPU collective communication with ICI and Pallas.
+    date: 11/2025 - 08/2028
+    description: TPU collective communication on ICI and Pallas.
   
   - title: Amazon
     title_link: https://aws.amazon.com/sagemaker/ai/
