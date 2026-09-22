@@ -4,7 +4,9 @@ layout: homepage
 
 ## Hi I'm Xuting Liu
 
-I'm a Ph.D. student at UPenn's [Distributed Systems Lab](https://dsl.cis.upenn.edu/) advised by [Vincent Liu](https://vincen.tl/).
+I'm a currently a Member of Technical Staff at [Inferact](https://inferact.ai/) building vLLM on TPUs.
+
+I'm a Ph.D. student on leave at UPenn's [Distributed Systems Lab](https://dsl.cis.upenn.edu/) advised by [Vincent Liu](https://vincen.tl/).
 
 Before joining UPenn, I got my bachelor's degree at UC Berkeley with a double major in Computer Science and Operations Research, and interned at the Sky Lab advised by [Joseph Gonzalez](http://people.eecs.berkeley.edu/~jegonzal/) and [Paras Jain](https://www.parasjain.com/).
 
