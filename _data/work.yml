@@ -9,7 +9,7 @@ main:
   - title: Google
     title_link: https://techsysinfra.google/research/
     group: Systems Research Group
-    date: 11/2025 - 08/2028
+    date: 11/2025 - 08/2026
     description: TPU collective communication on ICI and Pallas.
   
   - title: Amazon
