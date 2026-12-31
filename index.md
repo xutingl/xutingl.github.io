@@ -4,7 +4,7 @@ layout: homepage
 
 ## Hi I'm Xuting Liu
 
-I'm currently a Member of Technical Staff at [Inferact](https://inferact.ai/) building <span style="white-space: nowrap;"><img src="./assets/img/vllm.svg" style="width: 1em; vertical-align: -0.14em;"></span> vLLM on TPUs.
+I'm currently a Member of Technical Staff at [Inferact](https://inferact.ai/) building <span style="white-space: nowrap;"><img src="./assets/img/vllm.svg" style="width: 1em; vertical-align: -0.14em;"></span>vLLM on TPUs.
 
 I'm a Ph.D. student on leave at UPenn's [Distributed Systems Lab](https://dsl.cis.upenn.edu/) advised by [Vincent Liu](https://vincen.tl/).
 
