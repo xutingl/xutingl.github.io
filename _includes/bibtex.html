@@ -1,0 +1,8 @@
+{% if link.bibtex %}
+<button type="button" class="btn bibtex-toggle" aria-expanded="false"
+        aria-controls="bibtex-{{ link.gtag_item }}">BibTeX</button>
+<div class="bibtex-panel" id="bibtex-{{ link.gtag_item }}" hidden>
+  <button type="button" class="btn bibtex-copy" aria-live="polite">Copy</button>
+  <pre>{{ link.bibtex | escape }}</pre>
+</div>
+{% endif %}

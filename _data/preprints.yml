@@ -1,8 +1,19 @@
 main:
   # Always add a unique gtag_item to enable google analytics tracking!!
 
-  - title: "Dynamic Rebatching for Efficient Early-Exit Inference with DREX"
+  - title: "Batched Early-Exit LLM Inference Done Right with DREX"
     title_link: https://arxiv.org/abs/2512.15705
-    authors: <strong>Xuting Liu</strong>, Daniel Alexander, Siva Kesava Reddy Kakarla, Behnaz Arzani, Vincent Liu
-    arxiv: https://arxiv.org/abs/2402.06787
+    authors: <strong>Xuting Liu</strong>, Daniel Alexander, Jiaheng Lu, Siva Kesava Reddy Kakarla, Behnaz Arzani, Vincent Liu
+    arxiv: https://arxiv.org/abs/2512.15705
     gtag_item: DREX
+    bibtex: |-
+      @misc{liu2026drex,
+        title         = {Batched Early-Exit {LLM} Inference Done Right with {DREX}},
+        author        = {Xuting Liu and Daniel Alexander and Jiaheng Lu and
+                         Siva Kesava Reddy Kakarla and Behnaz Arzani and Vincent Liu},
+        year          = {2026},
+        eprint        = {2512.15705},
+        archivePrefix = {arXiv},
+        primaryClass  = {cs.DC},
+        url           = {https://arxiv.org/abs/2512.15705}
+      }

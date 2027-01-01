@@ -42,9 +42,7 @@
       {% if link.slides %} 
       <a href="{{ link.slides }}" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;" gtag-section="publications" gtag-item="{{ link.gtag_item }}">Slides</a>
       {% endif %}
-      {% if link.bibtex %} 
-      <a href="{{ link.bibtex }}" class="btn btn-sm z-depth-0" role="button" target="_blank" style="font-size:12px;" gtag-section="publications" gtag-item="{{ link.gtag_item }}">BibTex</a>
-      {% endif %}
+      {% include bibtex.html %}
       {% if link.notes %} 
       <strong> <i style="color:#e74d3c">{{ link.notes }}</i></strong>
       {% endif %}

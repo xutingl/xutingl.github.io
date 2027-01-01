@@ -8,6 +8,21 @@ main:
     paper: https://doi.org/10.1145/3676642.3736129
     code: https://github.com/xutingl/lambda-trim-artifact
     gtag_item: ltrim
+    bibtex: |-
+      @inproceedings{liu2025lambdatrim,
+        title     = {{$\lambda$-trim}: Optimizing Function Initialization
+                     in Serverless Applications With Cost-driven Debloating},
+        author    = {Liu, Xuting and Pavlatos, Spyros and Liu, Yuhao and Liu, Vincent},
+        booktitle = {Proceedings of the 30th ACM International Conference on
+                     Architectural Support for Programming Languages and
+                     Operating Systems, Volume 3},
+        series    = {ASPLOS '25},
+        year      = {2025},
+        pages     = {129--146},
+        publisher = {ACM},
+        doi       = {10.1145/3676642.3736129},
+        url       = {https://doi.org/10.1145/3676642.3736129}
+      }
 
   - title: "Rethinking Machine Learning Collective Communication as a Multi-Commodity Flow Problem (TECCL)"
     title_link: https://doi.org/10.1145/3651890.3672249
@@ -16,3 +31,19 @@ main:
     paper: https://doi.org/10.1145/3651890.3672249
     code: https://github.com/microsoft/TE-CCL
     gtag_item: TECCL
+    bibtex: |-
+      @inproceedings{liu2024teccl,
+        title     = {Rethinking Machine Learning Collective Communication
+                     as a Multi-Commodity Flow Problem},
+        author    = {Liu, Xuting and Arzani, Behnaz and
+                     Kakarla, Siva Kesava Reddy and Zhao, Liangyu and
+                     Liu, Vincent and Castro, Miguel and Kandula, Srikanth
+                     and Marshall, Luke},
+        booktitle = {Proceedings of the ACM SIGCOMM 2024 Conference},
+        series    = {ACM SIGCOMM '24},
+        year      = {2024},
+        pages     = {16--37},
+        publisher = {ACM},
+        doi       = {10.1145/3651890.3672249},
+        url       = {https://doi.org/10.1145/3651890.3672249}
+      }
