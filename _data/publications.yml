@@ -1,6 +1,13 @@
 main:
   # Always add a unique gtag_item to enable google analytics tracking!!
 
+  - title: "SCAR: Parallel Span Cross-Attention Repair for Context Deletion in LLMs"
+    title_link: https://openreview.net/forum?id=mvjA2ZcTDf
+    authors: "<strong>Xuting Liu</strong>, Jiajun Wang, Jiaheng Lu, Siva Kesava Reddy Kakarla, Behnaz Arzani, and Vincent Liu"
+    conference: International Conference on Learning Representations <strong>(ICLR)</strong>, 2027.
+    paper: https://openreview.net/forum?id=mvjA2ZcTDf
+    gtag_item: SCAR
+
   - title: "𝝀-trim: Optimizing Function Initialization in Serverless Applications With Cost-driven Debloating"
     title_link: https://doi.org/10.1145/3676642.3736129
     authors: "<strong>Xuting Liu</strong>*, Spyros Pavlatos*, Yuhao Liu, Vincent Liu (* Equal contribution)"
