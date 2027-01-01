@@ -4,11 +4,6 @@
 
 .publications .links .btn {
   display: inline-block;
-  appearance: none;
-  border-radius: 0;
-  background: transparent;
-  font: inherit;
-  font-size: 12px;
   line-height: 1.2;
   cursor: pointer;
 }
@@ -33,19 +28,21 @@
     background: transparent;
     color: inherit;
     cursor: pointer;
+    opacity: 0.75;
 
     &:hover, &:focus-visible {
-      background: rgba(128, 128, 128, 0.14);
+      opacity: 1;
+      background: rgba(128, 128, 128, 0.1);
     }
 
-    .check-icon, &.copied .copy-icon { display: none; }
+    .check-icon { display: none; }
     &.copied .check-icon { display: inline; color: #26966d; }
   }
 
   .bibtex-status {
     font-size: 13px;
 
-    &:empty, .copied + & {
+    &:empty, &.success {
       position: absolute;
       width: 1px;
       height: 1px;

@@ -5,7 +5,15 @@ document.querySelectorAll('.bibtex-toggle').forEach(toggle => {
   const status = panel.querySelector('.bibtex-status');
   let reset;
 
-  toggle.addEventListener('click', () => {
+  toggle.addEventListener('keydown', event => {
+    if (event.key === ' ') {
+      event.preventDefault();
+      toggle.click();
+    }
+  });
+
+  toggle.addEventListener('click', event => {
+    event.preventDefault();
     panel.hidden = !panel.hidden;
     toggle.setAttribute('aria-expanded', String(!panel.hidden));
   });
@@ -14,10 +22,12 @@ document.querySelectorAll('.bibtex-toggle').forEach(toggle => {
     try {
       await navigator.clipboard.writeText(citation.textContent);
       copy.classList.add('copied');
+      status.classList.add('success');
       status.textContent = 'BibTeX copied';
     } catch {
       window.getSelection().selectAllChildren(citation);
       copy.classList.remove('copied');
+      status.classList.remove('success');
       status.textContent = 'Selected — copy manually';
     }
     clearTimeout(reset);

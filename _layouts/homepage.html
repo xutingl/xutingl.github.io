@@ -53,11 +53,11 @@
     <link rel="stylesheet" href="./assets/css/font.css">
     {% endif %}
     {% if site.auto_dark_mode %}
-    <link rel="stylesheet" href="./assets/css/style.css">
-    <link rel="stylesheet" href="./assets/css/publications.css">
+    <link rel="stylesheet" href="./assets/css/style.css?v={{ site.github.build_revision }}">
+    <link rel="stylesheet" href="./assets/css/publications.css?v={{ site.github.build_revision }}">
     {% else %}
-    <link rel="stylesheet" href="./assets/css/style-no-dark-mode.css">
-    <link rel="stylesheet" href="./assets/css/publications-no-dark-mode.css">
+    <link rel="stylesheet" href="./assets/css/style-no-dark-mode.css?v={{ site.github.build_revision }}">
+    <link rel="stylesheet" href="./assets/css/publications-no-dark-mode.css?v={{ site.github.build_revision }}">
     {% endif %}
     
     {% if site.google_analytics %}
@@ -146,7 +146,7 @@
         
       </footer>
     </div>
-    <script src="{{ "/assets/js/bibtex.js" | relative_url }}"></script>
+    <script src="{{ "/assets/js/bibtex.js" | relative_url }}?v={{ site.github.build_revision }}"></script>
     <script src="{{ "/assets/js/scale.fix.js" | relative_url }}"></script>
     {% if site.google_analytics %}
     {% include event.html %}

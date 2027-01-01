@@ -1,15 +1,14 @@
 {% if link.bibtex %}
-<button type="button" class="btn bibtex-toggle" aria-expanded="false"
-        aria-controls="bibtex-{{ link.gtag_item }}">BibTeX</button>
+<a href="#bibtex-{{ link.gtag_item }}" class="btn btn-sm z-depth-0 bibtex-toggle"
+   role="button" style="font-size:12px;" aria-expanded="false"
+   aria-controls="bibtex-{{ link.gtag_item }}">BibTeX</a>
 <div class="bibtex-panel" id="bibtex-{{ link.gtag_item }}" hidden>
   <button type="button" class="bibtex-copy" aria-label="Copy BibTeX" title="Copy BibTeX">
     <svg width="17" height="17" viewBox="0 0 24 24" fill="none" stroke="currentColor"
          stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
-      <g class="copy-icon">
-        <rect x="8" y="8" width="13" height="13" rx="2.5"/>
-        <path d="M5 16a2 2 0 0 1-2-2V5a2 2 0 0 1 2-2h9a2 2 0 0 1 2 2"/>
-      </g>
-      <path class="check-icon" d="m4 12 5 5L20 6"/>
+      <path d="M9 4.5H7.5A2.5 2.5 0 0 0 5 7v12a2.5 2.5 0 0 0 2.5 2.5h9A2.5 2.5 0 0 0 19 19V7a2.5 2.5 0 0 0-2.5-2.5H15"/>
+      <rect x="9" y="2" width="6" height="5" rx="1.5"/>
+      <path class="check-icon" d="m8.5 14 2.5 2.5 4.5-5"/>
     </svg>
   </button>
   <span class="bibtex-status" role="status"></span>
