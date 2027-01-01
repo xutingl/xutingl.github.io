@@ -20,9 +20,11 @@ Machine learning systems for: Early-Exit / Speculative Decoding / Looped Transfo
 
 Distributed systems: PD disaggrgation, collective communication.
 
-{% include_relative _includes/preprints.md %}
-
 {% include_relative _includes/publications.md %}
+
+{% include_relative _includes/blog_posts.md %}
+
+{% include_relative _includes/preprints.md %}
 
 {% include_relative _includes/work.md %}
 

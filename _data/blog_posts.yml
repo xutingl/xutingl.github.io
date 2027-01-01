@@ -1,0 +1,12 @@
+main:
+  - title: "Scaling Kimi-K3.1-Pro Agentic Serving on TPU"
+    url: https://inferact.ai/news/scaling-kimi-k3-1-pro-agentic-serving-on-tpu
+    date: Dec 2026
+
+  - title: "Serving agentic workloads with TPU megakernels in vLLM"
+    url: https://inferact.ai/news/tpu-megakernels-vllm
+    date: Oct 2026
+
+  - title: "700 TPS on Kimi K3: A Case for TPU Megakernels"
+    url: https://inferact.ai/news/tpu-megakernels
+    date: Sep 2026
