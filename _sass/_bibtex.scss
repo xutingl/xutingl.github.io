@@ -2,11 +2,14 @@
   min-width: 0;
 }
 
-.publications .links button.btn {
+.publications .links .btn {
+  display: inline-block;
+  appearance: none;
+  border-radius: 0;
   background: transparent;
   font: inherit;
   font-size: 12px;
-  line-height: normal;
+  line-height: 1.2;
   cursor: pointer;
 }
 
@@ -16,11 +19,45 @@
   border: 1px solid #8886;
   border-radius: 5px;
   background: #8881;
-  text-align: right;
+
+  .bibtex-copy {
+    float: right;
+    display: grid;
+    place-items: center;
+    width: 32px;
+    height: 32px;
+    margin: -6px -6px 0 6px;
+    padding: 0;
+    border: 0;
+    border-radius: 6px;
+    background: transparent;
+    color: inherit;
+    cursor: pointer;
+
+    &:hover, &:focus-visible {
+      background: rgba(128, 128, 128, 0.14);
+    }
+
+    .check-icon, &.copied .copy-icon { display: none; }
+    &.copied .check-icon { display: inline; color: #26966d; }
+  }
+
+  .bibtex-status {
+    font-size: 13px;
+
+    &:empty, .copied + & {
+      position: absolute;
+      width: 1px;
+      height: 1px;
+      overflow: hidden;
+      clip-path: inset(50%);
+    }
+  }
 
   pre {
     max-width: none;
-    margin: 0.4rem 0 0;
+    margin: 0;
+    overflow: visible;
     padding: 0;
     border: none;
     background: transparent;
